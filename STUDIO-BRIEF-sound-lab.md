@@ -1,0 +1,12 @@
+# STUDIO BRIEF — SOUND LAB: THE SOUND ENGINE ARRAY (for Google AI Studio)
+
+## The simulation (read this first)
+Kaluga is heard before it is seen. A beautiful rack of sound modules — an ARRAY — each one a single sense done perfectly: the engine under you, the city around you, strangers talking into phones, a shopkeeper calling prices, a gang laughing on a corner, your own footsteps, a room's hum, cloth and leather, gunfire far and near, and under the fighting, the flutes. Everything delicate, sporadic, precise — like ASMR, never wallpaper. When the radio is off and the car is moving at night, the flutes ride with you: the silent drive.
+
+## Builder's Notes (machine precision)
+- **Design of record:** `sound-engine-array-2026-11-27.md` in this repo (8 modules: DRIVE, CITY, OVERHEARD LIFE, STEP, ROOM, SKIN, FIRE, VOICE) + the sound law in `studio-prompt-sound-engine-2026-11-26.md` (reference). The content charter for OVERHEARD LIFE (unique / funny / educational / witty / politically satirical at FICTIONAL targets and generic roles only — never real public figures) is in the array doc and governs all talk content.
+- **Files owned:** `src/sim/audio.ts` — rework it into the array (one module per sense, a master state bus). You may add `src/sim/soundArray/` modules beside it.
+- **States (from worldEventBus/crimeDirector — consume only, never write):** EXPLORE / RADIO-ON (floom recedes) / DANGER-NEAR / COMBAT / **SILENT DRIVE** (in a vehicle + radio off → floom plays; test asset `public/audio/floom/floom_01.wav` — the other 29 tracks integrate at engine merge).
+- **Build order:** (1) master bus + state machine; (2) DRIVE rework (the current synth engine is the known-bad baseline — replace its voice, keep its interface); (3) CITY beds + OVERHEARD LIFE playback hooks (bank-driven; banks produced separately — build the player + a small starter set from the dialogue bank categories already in the repo's content docs); (4) STEP / ROOM / SKIN foley synths; (5) FIRE + floom wiring incl. the sleuth single-tone layer; (6) VOICE spatial (distance/occlusion/off-screen).
+- **Do-not-touch:** crimeDirector.ts, worldEventBus.ts (consume only), trafficSystem.ts, pedestrianSystem.ts, humanCharacter.ts.
+- **Proof:** a bench scene (a street + a car) where EVERY module can be soloed and muted — the array is judged per module. Plus the silent-drive proof: enter car, radio off, floom blooms; radio on, floom recedes. Report: module list as built, state list live, frame/audio cost, 3-line summary.
