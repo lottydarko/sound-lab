@@ -11,6 +11,7 @@ Lotty's call: "we need a beautiful sound engine array." Not one audio system —
 6. **SKIN** — the small sounds: cloth, leather, a holster, a hand closing on a door frame, fingers on a wrist. The ASMR layer the snatch and grab animations play against.
 7. **FIRE** — gunfire by weapon and by distance, impacts, and the FLOOM states blooming under all of it (explore / radio-on / danger-near / combat — plus the SILENT DRIVE state below).
 8. **VOICE** — the spatial layer for produced dialogue: distance, occlusion, off-screen first (the sleuth's first line is always a voice with no visible speaker).
+9. **STRINGS** (Lotty, Nov 27) — the poignant layer: cello trios, symphonies — **majestic but minimal, and reverbed**. Its home is the CUTSCENE register: "like a cutscene in a movie kinda sequence — a classical slowing and reflection of the mind." When the game slows down and thinks — story sequences, dawn after a kidnap, a man alone with what he's done — the strings carry it. Audio state: REFLECTION, beside the floom states; floom is dread, strings are grief and grandeur.
 
 ## THE OVERHEARD LIFE CONTENT CHARTER (Lotty, Nov 27, 2026)
 His words: "unique funny — educational witty — politically satirical — don't point at public figures in real life."
